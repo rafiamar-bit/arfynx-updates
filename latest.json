@@ -1,0 +1,8 @@
+{
+  "version": "3.0.3",
+  "released": "2026-12-02",
+  "notes": "Update check built in. Finds samples that moved, warns clearly when audio files are missing.",
+  "page": "https://arfynx.live/product/arfynx-daw-bridge/",
+  "windows": "https://arfynx.live/wp-content/uploads/arfynx-daw-bridge/ARFYNX-DAW-Bridge-v3.0.3-Windows-x64.zip",
+  "mac": "https://arfynx.live/wp-content/uploads/arfynx-daw-bridge/ARFYNX-DAW-Bridge-v3.0.3-macOS.dmg"
+}
