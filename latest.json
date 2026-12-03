@@ -1,8 +1,8 @@
 {
-  "version": "3.1.0",
+  "version": "3.3.0",
   "released": "2026-12-03",
-  "notes": "New: Cubase support (beta). Convert Cubase 14.0.20+ and 15+ projects to Ableton Live and back via DAWproject. Mac: now runs on macOS 27 (requires macOS 12 or newer).",
+  "notes": "New look, conversion history and a Help guide. Convert between all three DAWs: Bitwig and Cubase now convert to each other too. Convert a project to an older or newer version of the same DAW (beta). Send bugs and ideas from inside the app.",
   "page": "https://arfynx.live/product/arfynx-daw-bridge/",
-  "windows": "https://arfynx.live/wp-content/uploads/arfynx-daw-bridge/ARFYNX-DAW-Bridge-v3.1.0-Windows-x64.zip",
-  "mac": "https://arfynx.live/wp-content/uploads/arfynx-daw-bridge/ARFYNX-DAW-Bridge-v3.1.0-macOS.dmg"
+  "windows": "https://arfynx.live/?arfx_dl=win",
+  "mac": "https://arfynx.live/?arfx_dl=mac"
 }
