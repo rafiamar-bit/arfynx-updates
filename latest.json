@@ -4,5 +4,6 @@
   "notes": "New look, conversion history and a Help guide. Convert between all three DAWs: Bitwig and Cubase now convert to each other too. Convert a project to an older or newer version of the same DAW (beta). Send bugs and ideas from inside the app.",
   "page": "https://arfynx.live/product/arfynx-daw-bridge/",
   "windows": "https://arfynx.live/?arfx_dl=win",
-  "mac": "https://arfynx.live/?arfx_dl=mac"
+  "mac": "https://arfynx.live/?arfx_dl=mac",
+  "linux": "https://arfynx.live/?arfx_dl=linux"
 }
